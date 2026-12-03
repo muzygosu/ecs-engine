@@ -63,6 +63,7 @@ Tkinter가 포함된 Python으로 `python -B scripts/benchmarker_gui.py`를 실�
 - [연구·실험·논문 기준](docs/research-goals.md)
 - [아키텍처와 모듈 경계](docs/architecture.md)
 - [기술 스택과 의존성](docs/tech-stack.md)
-- [벤치마크 API 사용법](docs/benchmarker-api.md)
+- [벤치마크 API 사용법](docs/benchmarker-api.md) 
+- [반복 벤치마크 실행 및 결과 검증](docs/benchmark-batches.md)
 
 구현 작업과 진행 상태는 GitHub 이슈에서 관리합니다.
